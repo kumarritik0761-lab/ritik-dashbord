@@ -1,0 +1,219 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ritik | Trading Dashboard</title>
+	<link rel="stylesheet" type="text/css" href="style.css">
+
+
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav class="navbar">
+
+    <div class="logo">TRADE<span style="color:white">PRO</span></div>
+
+    <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#markets">Markets</a>
+        <a href="#chart">Charts</a>
+        <a href="#features">Features</a>
+    </div>
+
+    <button class="login-btn" onclick="login()">
+        Login
+    </button>
+
+</nav>
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <h1>
+            Trade Smart.<br>
+            Grow You <span>Future.</span>
+        </h1>
+
+        <p>
+            Discover the world of financial markets.
+            Analyze charts, explore market trends and
+            improve your trading knowledge with TradePro.
+        </p>
+
+        <button class="start-btn"
+        onclick="document.getElementById('markets').scrollIntoView({behavior:'smooth'})">
+            Explore Markets →
+        </button>
+
+    </div>
+
+    <div class="hero-card">
+
+        <h3>Trading Dashboard</h3>
+
+        <small>Market Overview</small>
+
+        <h2>Market Insights</h2>
+
+        <p style="color:#9caabd; line-height:1.8">
+            Track market movements and explore
+            opportunities using professional charts.
+        </p>
+
+        <br>
+
+        <span class="green">● Market information</span>
+
+    </div>
+
+</section>
+
+<!-- MARKET SECTION -->
+<section class="section" id="markets">
+
+    <h2 class="section-title">Market Overview</h2>
+
+    <div class="market-grid">
+
+        <div class="market-card">
+            <h3>EUR / USD</h3>
+            <div class="price">1.08450</div>
+            <div class="change green">+0.42%</div>
+        </div>
+
+        <div class="market-card">
+            <h3>GBP / USD</h3>
+            <div class="price">1.27420</div>
+            <div class="change green">+0.31%</div>
+        </div>
+
+        <div class="market-card">
+            <h3>BTC / USD</h3>
+            <div class="price">67,450</div>
+            <div class="change red">-0.85%</div>
+        </div>
+
+        <div class="market-card">
+            <h3>GOLD / USD</h3>
+            <div class="price">2,340.50</div>
+            <div class="change green">+0.56%</div>
+        </div>
+
+    </div>
+
+    <p style="color:#8997aa; font-size:12px; margin-top:15px;">
+        Illustrative sample prices only. Not live market data.
+    </p>
+
+</section>
+
+<!-- TRADING CHART -->
+<section class="chart-section" id="chart">
+
+    <h2 class="section-title">Live Trading Chart</h2>
+
+    <div class="chart-box">
+
+        <iframe
+        src="https://s.tradingview.com/widgetembed/?symbol=FX%3AEURUSD&interval=60&theme=dark&style=1&locale=en&toolbar_bg=111827&enable_publishing=false&hide_top_toolbar=false&save_image=false&allow_symbol_change=true"
+        allowfullscreen>
+        </iframe>
+
+    </div>
+
+</section>
+
+<!-- FEATURES -->
+<section class="section" id="features">
+
+    <h2 class="section-title">Why Choose TradePro?</h2>
+
+    <div class="features">
+
+        <div class="feature-card">
+            <h3>📊 Advanced Charts</h3>
+            <p>
+                Analyze price movements using
+                professional trading charts.
+            </p>
+        </div>
+
+        <div class="feature-card">
+            <h3>⚡ Market Analysis</h3>
+            <p>
+                Explore market trends and
+                understand trading opportunities.
+            </p>
+        </div>
+
+        <div class="feature-card">
+            <h3>🔒 Secure Platform</h3>
+            <p>
+                Build a secure trading experience
+                with proper authentication.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CALL TO ACTION -->
+<section class="cta">
+
+    <h2>Ready to Explore Trading?</h2>
+
+    <p>
+        Start learning, analyzing and exploring
+        financial markets today.
+    </p>
+
+    <button class="start-btn" onclick="login()">
+        Get Started →
+    </button>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+
+    <div class="logo">TRADEPRO</div>
+
+    <p>
+        Home | Markets | Charts | Features
+    </p>
+
+    <br>
+
+    <p>
+        © 2026 TradePro. All Rights Reserved.
+    </p>
+
+    <p>
+        Trading involves risk. This website is an
+        informational demo and does not execute trades.
+    </p>
+
+</footer>
+
+<!-- JAVASCRIPT -->
+<script>
+
+function login() {
+    alert("Welcome to TradePro! Login system will be connected soon.");
+}
+
+</script>
+
+</body>
+</html>
+
+
+
